@@ -1,4 +1,4 @@
-*Progress
-*TODO
-*Goals
-*Tools
+1Progress
+1TODO
+1Goals
+1Tools
