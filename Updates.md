@@ -1,2 +1,2 @@
-##04/04/2016: 
+##### 04/04/2016: 
 Created organization ( open source .. so its free ;] ) and made the master repo. Started a 'dev' team which is made up of me and rene. And finally, started working on this git-wiki. This can be used for documentation as we develop. 
